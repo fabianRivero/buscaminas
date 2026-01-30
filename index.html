@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Buscaminas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Buscaminas</h1>
+
+    <section class="controls">
+      <div class="dificulty">
+        <h2>Dificultades:</h2>
+          <button id="easy" type="button">Facil</button>
+          <button id="mid" type="button">Intermedio</button>
+          <button id="hard" type="button">Dificil</button>
+      </div>
+      
+      <div class="mode">
+        <label>
+          Filas
+          <input id="rows" type="number" min="4" max="30" value="8">
+        </label>
+        <label>
+          Columnas
+          <input id="cols" type="number" min="4" max="30" value="8">
+        </label>
+        <label>
+          Minas
+          <input id="mines" type="number" min="1" value="10">
+        </label>
+      </div>
+
+      <button id="startBtn" type="button">Iniciar / Reiniciar</button>
+    </section>
+
+    <section class="status">
+      <div>Tiempo: <span id="time">0.00.0</span>s</div>
+      <div>Minas restantes: <span id="minesLeft">0</span></div>
+      <div>Mejor tiempo: <span id="bestTime">—</span></div>
+      <p id="message" class="message"></p>
+    </section>
+
+    <section id="board" class="board"></section>
+  </main>
+
+    <script type="module" src="./scripts/main.js"></script>
+</body>
+</html>
